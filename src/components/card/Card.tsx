@@ -18,8 +18,8 @@ const Card = (props: propsType) => {
 };
 
 const CardDiv = styled("div")({
-  width: "600px",
-  height: "150px",
+  maxWidth: "600px",
+  maxHeight: "150px",
   backgroundColor: "#999999",
   borderRadius: "12px",
 
@@ -27,6 +27,7 @@ const CardDiv = styled("div")({
   flexDirection: "column",
   alignItems: "center",
   justifyContent: "center",
+
   gap: "20px",
 });
 
