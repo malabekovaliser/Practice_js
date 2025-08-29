@@ -2,7 +2,6 @@ import styled from "@emotion/styled";
 
 interface propsType {
   h1Text?: string;
-
   sulkaRef?: any;
   linkText?: string;
 }
@@ -18,8 +17,8 @@ const Card = (props: propsType) => {
 };
 
 const CardDiv = styled("div")({
-  maxWidth: "600px",
-  maxHeight: "150px",
+  width: "600px",
+  height: "150px",
   backgroundColor: "#999999",
   borderRadius: "12px",
 
