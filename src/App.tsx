@@ -9,3 +9,5 @@ const App = () => {
 };
 
 export default App;
+
+// git remote remove origin - удаляет старую версию
