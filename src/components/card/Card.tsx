@@ -26,7 +26,6 @@ const CardDiv = styled("div")({
   flexDirection: "column",
   alignItems: "center",
   justifyContent: "center",
-
   gap: "20px",
 });
 
